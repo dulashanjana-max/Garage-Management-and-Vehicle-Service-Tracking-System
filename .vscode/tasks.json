@@ -1,0 +1,34 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Rebuild Backend JAR",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"\"C:\\Maven\\maven-3.9.12\\bin\\mvn.cmd\" clean package -DskipTests"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}/backend"
+			},
+			"group": "build"
+		},
+		{
+			"label": "Rebuild and Start Backend",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"\"C:\\Maven\\maven-3.9.12\\bin\\mvn.cmd\" clean package -DskipTests && java -jar target\\gvsts-1.0.0.jar"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}/backend"
+			},
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}

@@ -1,0 +1,244 @@
+/* ─── Feedback Form Styles ─────────────────────────────────────────────── */
+
+.fb-form-wrapper {
+  width: 100%;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  animation: slideInUp 0.5s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fb-form-container {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07),
+              0 10px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e8e8e8;
+}
+
+.fb-form-container h2 {
+  color: #1a1a1a;
+  margin: 0 0 10px 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.fb-subtitle {
+  color: #666;
+  margin: 0 0 30px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Login Prompt */
+.fb-login-prompt {
+  text-align: center;
+  padding: 60px 40px;
+  background: #f5f5f5;
+  border: 2px dashed #ddd;
+}
+
+.fb-login-prompt p {
+  color: #666;
+  margin: 0;
+  font-size: 16px;
+}
+
+.fb-login-prompt a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.fb-login-prompt a:hover {
+  color: #0056b3;
+}
+
+/* Alerts */
+.fb-alert {
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fb-alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.fb-alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Form */
+.fb-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.fb-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fb-form-group label {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 15px;
+}
+
+/* Rating Input */
+.fb-rating-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fb-star {
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #ddd;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.fb-star:hover,
+.fb-star.active {
+  color: #ffc107;
+  transform: scale(1.15);
+}
+
+.fb-rating-value {
+  margin-left: 10px;
+  font-weight: 600;
+  color: #666;
+  min-width: 50px;
+}
+
+/* Inputs */
+.fb-input,
+.fb-textarea {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.fb-input:focus,
+.fb-textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+  background-color: #fafbff;
+}
+
+.fb-textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.fb-char-count {
+  font-size: 12px;
+  color: #999;
+  text-align: right;
+}
+
+/* Submit Button */
+.fb-submit-btn {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.fb-submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 86, 179, 0.4);
+}
+
+.fb-submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.fb-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Form Note */
+.fb-form-note {
+  background-color: #f0f7ff;
+  border-left: 4px solid #007bff;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #0056b3;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fb-form-wrapper {
+    padding: 15px;
+  }
+
+  .fb-form-container {
+    padding: 25px;
+  }
+
+  .fb-form-container h2 {
+    font-size: 24px;
+  }
+
+  .fb-star {
+    font-size: 28px;
+  }
+}

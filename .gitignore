@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+.m2/
+target/
+*.log
+*.txt
+build/
+dist/

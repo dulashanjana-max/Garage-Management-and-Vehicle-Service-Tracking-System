@@ -1,0 +1,150 @@
+.pending-appointments-notification {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border-left: 4px solid #f59e0b;
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.notification-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+}
+
+.notification-icon {
+  color: #f59e0b;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-text h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #92400e;
+  margin-bottom: 4px;
+}
+
+.notification-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #b45309;
+  line-height: 1.4;
+}
+
+.notification-button {
+  background-color: #f59e0b;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.notification-button:hover {
+  background-color: #d97706;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.4);
+}
+
+.notification-button:active {
+  transform: translateY(1px);
+}
+
+.notification-close {
+  background: none;
+  border: none;
+  color: #b45309;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.notification-close:hover {
+  color: #92400e;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .pending-appointments-notification {
+    margin: 16px 0;
+    padding: 12px 16px;
+  }
+
+  .notification-content {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .notification-text {
+    flex: 1 1 auto;
+    order: 2;
+  }
+
+  .notification-text h3 {
+    font-size: 15px;
+  }
+
+  .notification-text p {
+    font-size: 13px;
+  }
+
+  .notification-button {
+    order: 3;
+    flex: 1 1 100%;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .notification-icon {
+    order: 1;
+  }
+
+  .notification-close {
+    order: 4;
+  }
+}
+
+@media (max-width: 480px) {
+  .pending-appointments-notification {
+    margin: 12px 0;
+    padding: 12px;
+  }
+
+  .notification-content {
+    gap: 8px;
+  }
+
+  .notification-button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .notification-icon {
+    width: 20px;
+    min-width: 20px;
+  }
+
+  .notification-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+}
